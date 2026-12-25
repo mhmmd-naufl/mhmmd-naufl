@@ -43,9 +43,7 @@ Software Engineering graduate with a hybrid background in **technical developmen
 
 <sub>BNSP Certified Junior Mobile Programmer · UI/UX, visual branding, live event production</sub>
 
-<details>
-<summary><b>Featured projects</b> — click to expand</summary>
-<br>
+### Featured projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -55,60 +53,22 @@ Software Engineering graduate with a hybrid background in **technical developmen
 | **[OCR_BIBNumber](https://github.com/mhmmd-naufl/OCR_BIBNumber)** | Detects, tracks, and reads race bib numbers from video into CSV | YOLOv8 · ByteTrack · OCR |
 | **[ssd-wear-guard](https://github.com/mhmmd-naufl/ssd-wear-guard)** | Zero-dependency Node.js CLI guardrails that protect SSDs from AI agent wear | Node.js |
 
-</details>
-
-<details>
-<summary><b>Beyond code</b> — click to expand</summary>
-<br>
+### Beyond code
 
 - **Design:** Figma, Adobe Illustrator, UI/UX, visual branding
 - **Video & broadcast:** CapCut, OBS Studio, multi-camera live setup
 - **Production:** event management and creative direction
 
-</details>
-
-<details>
-<summary><b>GitHub at a glance</b> — click to expand</summary>
-<br>
+### GitHub at a glance
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mhmmd-naufl&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&hide=issues" />
     <img src="https://github-readme-stats.vercel.app/api?username=mhmmd-naufl&show_icons=true&hide_border=true&rank_icon=github&hide=issues" alt="GitHub stats" height="160">
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mhmmd-naufl&layout=compact&hide_border=true&langs_count=6&theme=github_dark" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhmmd-naufl&layout=compact&hide_border=true&langs_count=6" alt="Top languages" height="160">
-  </picture>
 </p>
 
-</details>
-
-### Contribution graph
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mhmmd-naufl/mhmmd-naufl/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/mhmmd-naufl/mhmmd-naufl/output/github-snake.svg" alt="GitHub contribution snake" />
-  </picture>
-</p>
-
-<details>
-<summary><b>3D contribution graph</b> — click to expand</summary>
-<br>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mhmmd-naufl/mhmmd-naufl/main/profile-3d-contrib/profile-night-green.svg" />
-    <img src="https://raw.githubusercontent.com/mhmmd-naufl/mhmmd-naufl/main/profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution graph">
-  </picture>
-</p>
-
-</details>
-
-<details>
-<summary><b>Pac-Man contribution graph</b> — click to expand</summary>
-<br>
+### Pac-Man contribution graph
 
 <p align="center">
   <picture>
@@ -116,8 +76,6 @@ Software Engineering graduate with a hybrid background in **technical developmen
     <img src="https://raw.githubusercontent.com/mhmmd-naufl/mhmmd-naufl/arcade/pacman-contribution-graph.svg" alt="Pac-Man contribution graph">
   </picture>
 </p>
-
-</details>
 
 ---
 
