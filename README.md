@@ -1,81 +1,35 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Naufal+%F0%9F%91%8B;Software+Engineering+Student;Full-stack+Developer+%26+Creative+Technologist;I+build+useful+things+that+look+good." alt="Typing SVG" />
-
-<p><em>Bridging functional code and compelling visual design.</em></p>
-
-<p>
-  <a href="https://mhmmd-naufl.pages.dev"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/mhmmd-naufl"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://behance.net/mhmmdnaufl"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
-  <a href="mailto:novalqwerty15@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
-
-</div>
-
-### 👋 About me
-
-Software Engineering undergraduate with a hybrid background in **technical development** and **creative production**. I turn ideas into products that are technically solid and visually engaging.
-
-- 🌱 Currently exploring frontend craft, user-centric design, and AI-powered tools.
-- 🛠️ Building responsive web apps with modern JavaScript ecosystems.
-- 💼 Open to freelance and collaborations in web development, UI/UX, and creative production.
-- ⚡ Fun fact: *just ordinary people, building useful things.*
-
-### 🧰 Tech & tools
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
-  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white" alt="Adobe Illustrator">
-  <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white" alt="OBS Studio">
-</p>
-
-<sub>🎓 BNSP Certified Junior Mobile Programmer · 🎬 UI/UX, visual branding, live event production</sub>
-
-<details>
-<summary><b>🚀 Featured projects</b> — click to expand</summary>
-<br>
-
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **[Solea](https://github.com/mhmmd-naufl/Solea)** | Full-stack shoe laundry operations: bookings, status tracking, technician queue, admin insights | FastAPI · React · Supabase |
-| **[VibeSift](https://github.com/mhmmd-naufl/VibeSift)** | AI playlist curator for Spotify from natural-language prompts | Next.js · FastAPI · LiteLLM |
-| **[beberes](https://github.com/mhmmd-naufl/beberes)** | Data-quality CLI for messy Indonesian spreadsheets (Excel/CSV) with dry-run and undo | Python · Typer |
-| **[OCR_BIBNumber](https://github.com/mhmmd-naufl/OCR_BIBNumber)** | Detects, tracks, and reads race bib numbers from video into CSV | YOLOv8 · ByteTrack · OCR |
-| **[ssd-wear-guard](https://github.com/mhmmd-naufl/ssd-wear-guard)** | Zero-dependency Node.js CLI guardrails that protect SSDs from AI agent wear | Node.js |
-
-</details>
-
-<details>
-<summary><b>🎨 Beyond code</b> — click to expand</summary>
-<br>
-
-- **Design:** Figma, Adobe Illustrator, UI/UX, visual branding
-- **Video & broadcast:** CapCut, OBS Studio, multi-camera live setup
-- **Production:** event management and creative direction
-
-</details>
-
-<details>
-<summary><b>📊 GitHub at a glance</b> — click to expand</summary>
-<br>
+<h1 align="center">Muhammad Naufal Aulia</h1>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mhmmd-naufl&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&hide=issues" />
-    <img src="https://github-readme-stats.vercel.app/api?username=mhmmd-naufl&show_icons=true&hide_border=true&rank_icon=github&hide=issues" alt="GitHub stats" height="160">
-  </picture>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1500&color=2F81F7&center=true&vCenter=true&width=520&lines=Software+Engineering+Student;Full-stack+Developer+%26+Creative+Technologist;I+build+useful+things+that+look+good." alt="Typing SVG" />
 </p>
 
-</details>
+<p align="center">
+  <a href="https://mhmmd-naufl.pages.dev">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/mhmmd-naufl">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://behance.net/mhmmdnaufl">Behance</a> &nbsp;·&nbsp;
+  <a href="mailto:novalqwerty15@gmail.com">Email</a>
+</p>
 
 ---
 
-<div align="center">
-  <sub>Made with curiosity — and a little too much ☕</sub>
-</div>
+Software Engineering undergraduate bridging **development** and **creative production** — I build web products that are technically solid and visually engaging.
+
+**Stack**  
+JavaScript · Python · React · FastAPI · Tailwind CSS · Figma · Adobe Illustrator · OBS Studio
+
+**Selected work**  
+- [Solea](https://github.com/mhmmd-naufl/Solea) — shoe laundry operations platform · FastAPI, React, Supabase
+- [VibeSift](https://github.com/mhmmd-naufl/VibeSift) — AI playlist curator for Spotify · Next.js, FastAPI, LiteLLM
+- [beberes](https://github.com/mhmmd-naufl/beberes) — data-quality CLI for messy Indonesian spreadsheets · Python
+
+<details>
+<summary><b>More</b></summary>
+<br>
+
+- Exploring frontend craft, user-centric design, and AI-powered tools.
+- Open to freelance and collaborations in web development, UI/UX, and creative production.
+- BNSP Certified Junior Mobile Programmer.
+- Based in Banyuwangi, Indonesia.
+
+</details>
