@@ -76,6 +76,10 @@ Software Engineering graduate with a hybrid background in **technical developmen
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mhmmd-naufl&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&hide=issues" />
     <img src="https://github-readme-stats.vercel.app/api?username=mhmmd-naufl&show_icons=true&hide_border=true&rank_icon=github&hide=issues" alt="GitHub stats" height="160">
   </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mhmmd-naufl&layout=compact&hide_border=true&langs_count=6&theme=github_dark" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhmmd-naufl&layout=compact&hide_border=true&langs_count=6" alt="Top languages" height="160">
+  </picture>
 </p>
 
 </details>
@@ -88,6 +92,32 @@ Software Engineering graduate with a hybrid background in **technical developmen
     <img src="https://raw.githubusercontent.com/mhmmd-naufl/mhmmd-naufl/output/github-snake.svg" alt="GitHub contribution snake" />
   </picture>
 </p>
+
+<details>
+<summary><b>3D contribution graph</b> — click to expand</summary>
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mhmmd-naufl/mhmmd-naufl/main/profile-3d-contrib/profile-night-green.svg" />
+    <img src="https://raw.githubusercontent.com/mhmmd-naufl/mhmmd-naufl/main/profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution graph">
+  </picture>
+</p>
+
+</details>
+
+<details>
+<summary><b>Pac-Man contribution graph</b> — click to expand</summary>
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mhmmd-naufl/mhmmd-naufl/arcade/pacman-contribution-graph-dark.svg" />
+    <img src="https://raw.githubusercontent.com/mhmmd-naufl/mhmmd-naufl/arcade/pacman-contribution-graph.svg" alt="Pac-Man contribution graph">
+  </picture>
+</p>
+
+</details>
 
 ---
 
