@@ -2,7 +2,7 @@
 
 <h1>Muhammad Naufal Aulia</h1>
 
-<p><b>Software Engineering Undergraduate · Full-stack Developer · Creative Technologist</b></p>
+<p><b>Software Engineering Graduate · Full-stack Developer · Creative Technologist</b></p>
 
 <p><em>Bridging functional code and compelling visual design.</em></p>
 
@@ -21,11 +21,11 @@
 
 ### About me
 
-Software Engineering undergraduate with a hybrid background in **technical development** and **creative production**. I turn ideas into products that are technically solid and visually engaging.
+Software Engineering graduate with a hybrid background in **technical development** and **creative production**. I turn ideas into products that are technically solid and visually engaging.
 
 - Currently exploring frontend craft, user-centric design, and AI-powered tools.
 - Building responsive web apps with modern JavaScript ecosystems.
-- Open to freelance and collaborations in web development, UI/UX, and creative production.
+- Open to full-time roles, freelance work, and collaborations in web development, UI/UX, and creative production.
 - Fun fact: *just ordinary people, building useful things.*
 
 ### Tech & tools
